@@ -34,8 +34,8 @@
 Примеры:
 ```c#
 int number = 5; // 5 - целочисленный литерал
-char letter = 'g'; // 'g' - литерал типа char
-Console.WriteLine("Hello World"); // "Hello World" - строковый литерал
+char letter = 'g'; // g - литерал типа char
+Console.WriteLine("Hello World"); // Hello World - строковый литерал
 ```
 
 # Переменные (variables)
