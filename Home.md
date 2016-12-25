@@ -1,3 +1,1 @@
-# Обучение
-1. Базовый уровень
-    1. [Начальный уровень](Начальный-уровень)
+Перенесено [сюда](https://github.com/rZinnatov/learning-programming/wiki)
